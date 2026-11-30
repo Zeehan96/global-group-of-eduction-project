@@ -196,7 +196,8 @@
   transform: translateY(-3px);
 }
 
-.service-block:hover .inner-box p {
+.service-block:hover .inner-box p,
+.service-block:hover .inner-box h3 {
   color: #ffffff;
 }
 

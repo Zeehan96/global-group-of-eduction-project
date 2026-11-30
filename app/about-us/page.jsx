@@ -52,17 +52,17 @@ export default function AboutUsPage() {
             {/* Text content */}
             <div className="flex-1">
                 <h2 className="text-[#0b1a37] mb-3">Global Group Of Education</h2>
-                <p className="text-gray-600 text-sm leading-relaxed mb-5">
+                <p className="mb-5" style={{ color: '#212529', fontSize: '16px', lineHeight: '27px', marginTop: '7px', textAlign: 'justify' }}>
                   In this era of educational competition, the Global Group of Education brings you the finest consultants to help you achieve your desired degree from one of the best institutes in the UK and the world top-ranked universities. Our consultants are co-operative and excel at their work.
                 </p>
 
                 <h4 className="text-[#0b1a37] uppercase tracking-wide mb-2">Our Well-Grounded Team</h4>
-                <p className="text-gray-600 text-sm leading-relaxed mb-5">
+                <p className="mb-5" style={{ color: '#212529', fontSize: '16px', lineHeight: '27px', marginTop: '7px', textAlign: 'justify' }}>
                   We have trustworthy consultant's veterans who are highly qualified and are skilled at their work. Our expert team that will guide you according to your preference and potential, and will also provide you with impartial advice.
                 </p>
 
                 <h4 className="text-[#0b1a37] uppercase tracking-wide mb-2">Why Choose Global Group of Education?</h4>
-                <p className="text-gray-600 text-sm leading-relaxed mb-6">
+                <p className="mb-6" style={{ color: '#212529', fontSize: '16px', lineHeight: '27px', marginTop: '7px', textAlign: 'justify' }}>
                   We have a mission of making international education accessible and providing students with opportunities that will lead them towards a successful career. We are reliable, co-operative and have a fantastic team working to make education even more convenient.
                 </p>
 
