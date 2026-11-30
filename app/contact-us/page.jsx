@@ -76,18 +76,15 @@ function ContactForm() {
 export default function ContactUsPage() {
   return (
     <div>
-      {/* Banner — full image, no crop */}
-      <div className="relative text-white text-center overflow-hidden" style={{ minHeight: '480px' }}>
+      {/* Banner */}
+      <div className="relative text-white overflow-hidden" style={{ minHeight: '480px' }}>
         <div className="absolute inset-0 z-0">
-          <img src="/assets/images/contactusimage.jpg" alt="Contact Us"
+          <img src="/assets/images/contact-us-page-image.jpg" alt="Contact Us"
             className="w-full h-full object-cover object-top" />
-          <div className="absolute inset-0" style={{ background: 'rgba(8,15,36,0.65)' }}></div>
+          <div className="absolute inset-0" style={{ background: 'rgba(8,15,36,0.40)' }}></div>
         </div>
-        <div className="relative z-10 max-w-[1200px] mx-auto px-6 lg:px-10 flex flex-col items-center justify-center py-20" style={{ minHeight: '480px' }}>
+        <div className="relative z-10 max-w-[1200px] mx-auto px-6 lg:px-10 flex flex-col items-center justify-end pb-16" style={{ minHeight: '480px' }}>
           <h1 className="text-white" style={{ fontSize: '44px', lineHeight: '54px', fontWeight: '700' }}>Contact Us</h1>
-          <p style={{ fontSize: '14px', color: '#ffffff', fontWeight: '400' }} className="max-w-xl mx-auto mt-4">
-            Reach out to our expert team for 100% free counselling, university selection, and visa guidance.
-          </p>
         </div>
       </div>
 

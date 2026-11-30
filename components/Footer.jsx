@@ -77,7 +77,7 @@ export default function Footer() {
         <div>
           <Link href="/">
             <div className="w-16 h-16 rounded-full bg-white flex items-center justify-center shadow-md mb-6">
-              <img src="/assets/images/bgremoveicon.png" alt="Global Group of Education" className="h-13 w-13 object-contain p-1" />
+              <img src="/assets/images/bgremoveicon.png" alt="Global Group of Education" className="h-14 w-14 object-contain" />
             </div>
           </Link>
           <p className="text-gray-400 text-sm leading-relaxed mb-5">
