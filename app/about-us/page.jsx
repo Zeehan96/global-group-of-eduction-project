@@ -13,7 +13,6 @@ export default function AboutUsPage() {
   return (
     <div>
       <PageBanner
-        chip="Who We Are"
         title="About Us"
         subtitle="Your trusted study abroad consultancy with 10+ years of excellence in guiding students to top universities worldwide."
         videoHero={true}

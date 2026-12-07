@@ -13,6 +13,9 @@
     font-family: 'Rubik', sans-serif !important;
     box-sizing: border-box;
   }
+  p, li {
+    color: #212529;
+  }
   html {
     scroll-behavior: smooth;
     overflow-y: scroll;

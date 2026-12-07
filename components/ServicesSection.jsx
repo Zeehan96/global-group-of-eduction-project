@@ -25,14 +25,11 @@ export default function ServicesSection() {
 
         {/* Heading */}
         <div className="text-center mb-10">
-          <span className="inline-flex items-center gap-2 text-[#fbaf1b] text-[11px] font-semibold tracking-widest uppercase px-3 py-1 rounded-md mb-4"
-            style={{ backgroundColor: 'rgba(251,175,27,0.08)' }}>
-            <Award size={13} /> What We Offer
-          </span>
+         
           <h2 className="text-white font-semibold">Our Services</h2>
-          <p className="text-gray-400 text-sm max-w-xl mx-auto mt-2">
+          {/* <p className="text-gray-400 text-sm max-w-xl mx-auto mt-2">
             Global Group of Education helps you get admission in your preferred university.
-          </p>
+          </p> */}
         </div>
 
         {/* Grid */}

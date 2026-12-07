@@ -38,7 +38,7 @@ const destinationData = {
       {
         title: 'Language Preparation',
         img: '/assets/images/study-in-uk-images/languageperpration.jpg',
-        text: 'English language proficiency is an important requirement for admission to UK universities. Students can demonstrate their ability through recognised tests depending on their chosen institution and programme.\n\nCommonly accepted qualifications include:\n\n• IELTS Academic: Internationally recognised test assessing listening, reading, writing and speaking.\n\n• PTE Academic: Computer-based test widely accepted by UK universities.\n\n• LanguageCert: Accepted by certain universities subject to individual requirements.',
+        text: 'English language proficiency is an essential admission requirement for most UK universities. Students can demonstrate their English language ability through recognised English proficiency tests, depending on their chosen institution and programme.\n\n• IELTS Academic: An internationally recognised English language test assessing listening, reading, writing and speaking skills.\n\n• PTE Academic: A computer-based English proficiency test widely accepted by UK universities.\n\nOther accepted qualifications may include LanguageCert, TOEFL iBT, Cambridge English and other university-approved English language tests, subject to individual institutional requirements.',
       },
       {
         title: 'Scholarships in the UK',
@@ -83,7 +83,7 @@ const destinationData = {
       {
         title: 'Language Preparation',
         img: '/assets/images/study-in-usa-image/languageprepration.jpg',
-        text: 'English language proficiency is an important requirement for admission to US universities. Students can demonstrate their ability through recognised tests depending on their chosen institution and programme.\n\nCommonly accepted qualifications include:\n\n• IELTS Academic: Internationally recognised test assessing listening, reading, writing and speaking.\n\n• PTE Academic: Computer-based test accepted by many US universities.\n\n• LanguageCert: Accepted by certain universities subject to individual requirements.',
+        text: 'English language proficiency is an essential admission requirement for most US universities. Students can demonstrate their English language ability through recognised English proficiency tests, depending on their chosen institution and programme.\n\n• IELTS Academic: An internationally recognised English language test assessing listening, reading, writing and speaking skills.\n\n• PTE Academic: A computer-based English proficiency test widely accepted by US universities.\n\nOther accepted qualifications may include LanguageCert, TOEFL iBT, Cambridge English and other university-approved English language tests, subject to individual institutional requirements.',
       },
       {
         title: 'Scholarships in the USA',
@@ -128,7 +128,7 @@ const destinationData = {
       {
         title: 'Language Preparation',
         img: '/assets/images/canada-images/LanguagePreparation.jpg',
-        text: 'English language proficiency is an important requirement for admission to most Canadian universities. Students can demonstrate their ability through recognised tests depending on their chosen university and programme.\n\nCommonly accepted qualifications include:\n\n• IELTS Academic: Internationally recognised test assessing listening, reading, writing and speaking.\n\n• PTE Academic: Computer-based test widely accepted by Canadian universities.\n\n• LanguageCert: Accepted by certain universities subject to individual requirements.',
+        text: 'English language proficiency is an essential admission requirement for most Canadian universities. Students can demonstrate their English language ability through recognised English proficiency tests, depending on their chosen university and programme.\n\n• IELTS Academic: An internationally recognised English language test assessing listening, reading, writing and speaking skills.\n\n• PTE Academic: A computer-based English proficiency test widely accepted by Canadian universities.\n\nOther accepted qualifications may include LanguageCert, TOEFL iBT, Cambridge English and other university-approved English language tests, subject to individual institutional requirements.',
       },
       {
         title: 'Scholarships in Canada',
@@ -173,7 +173,7 @@ const destinationData = {
       {
         title: 'Language Preparation',
         img: '/assets/images/australia-images/lang-prepartaion.jpeg',
-        text: 'English language proficiency is an important requirement for admission to many Australian universities. Students can demonstrate their English language ability through recognised tests, depending on their chosen university and programme.\n\nCommonly accepted English language qualifications include:\n\n• IELTS Academic: An internationally recognised English proficiency test assessing listening, reading, writing and speaking.\n\n• PTE Academic: A computer-based English language test widely accepted by Australian universities.\n\n• LanguageCert: Accepted by certain universities and education providers, subject to their individual requirements.',
+        text: 'English language proficiency is an essential admission requirement for most Australian universities. Students can demonstrate their English language ability through recognised English proficiency tests, depending on their chosen university and programme.\n\n• IELTS Academic: An internationally recognised English language test assessing listening, reading, writing and speaking skills.\n\n• PTE Academic: A computer-based English proficiency test widely accepted by Australian universities.\n\nOther accepted qualifications may include LanguageCert, TOEFL iBT, Cambridge English and other university-approved English language tests, subject to individual institutional requirements.',
       },
       {
         title: 'Scholarships in Australia',
@@ -273,7 +273,7 @@ const destinationData = {
       {
         title: 'Language Preparation',
         img: '/assets/images/euorope-images/languageproepration.jpg',
-        text: 'English language proficiency is an important requirement for admission to many European universities offering English-taught programmes. Students can demonstrate their ability through recognised tests depending on their chosen university and country.\n\nCommonly accepted qualifications include:\n\n• IELTS Academic: Internationally recognised test assessing listening, reading, writing and speaking.\n\n• PTE Academic: Computer-based test accepted by many European institutions.\n\n• LanguageCert: Accepted by certain universities subject to individual requirements.',
+        text: 'English language proficiency is an essential admission requirement for most European universities offering English-taught programmes. Students can demonstrate their English language ability through recognised English proficiency tests, depending on their chosen university and country.\n\n• IELTS Academic: An internationally recognised English language test assessing listening, reading, writing and speaking skills.\n\n• PTE Academic: A computer-based English proficiency test accepted by many European institutions.\n\nOther accepted qualifications may include LanguageCert, TOEFL iBT, Cambridge English and other university-approved English language tests, subject to individual institutional requirements.',
       },
       {
         title: 'Scholarships in Europe',
@@ -318,7 +318,7 @@ const destinationData = {
       {
         title: 'Language Preparation',
         img: '/assets/images/study-in-newzealand-images/languagepreparation.jpg',
-        text: 'English language proficiency is an important requirement for admission to New Zealand universities. Students can demonstrate their ability through recognised tests depending on their chosen institution and programme.\n\nCommonly accepted qualifications include:\n\n• IELTS Academic: Internationally recognised test assessing listening, reading, writing and speaking.\n\n• PTE Academic: Computer-based test widely accepted by New Zealand universities.\n\n• LanguageCert: Accepted by certain universities subject to individual requirements.',
+        text: 'English language proficiency is an essential admission requirement for most New Zealand universities. Students can demonstrate their English language ability through recognised English proficiency tests, depending on their chosen institution and programme.\n\n• IELTS Academic: An internationally recognised English language test assessing listening, reading, writing and speaking skills.\n\n• PTE Academic: A computer-based English proficiency test widely accepted by New Zealand universities.\n\nOther accepted qualifications may include LanguageCert, TOEFL iBT, Cambridge English and other university-approved English language tests, subject to individual institutional requirements.',
       },
       {
         title: 'Scholarships in New Zealand',
@@ -501,14 +501,14 @@ export default async function DynamicSlugPage({ params }) {
                     para.startsWith('•') ? (
                       <ul key={j} className="mb-2 flex flex-col gap-1.5">
                         {para.split('\n').filter(l => l.trim()).map((line, k) => (
-                          <li key={k} className="flex items-start gap-2 text-sm text-gray-600 leading-relaxed">
+                          <li key={k} className="flex items-start gap-2 text-sm leading-relaxed" style={{ color: '#212529' }}>
                             <span className="text-[#fbaf1b] font-bold mt-0.5 flex-shrink-0">•</span>
                             <span>{line.replace(/^•\s*/, '')}</span>
                           </li>
                         ))}
                       </ul>
                     ) : (
-                      <p key={j} className="text-gray-500 text-sm leading-relaxed mb-2">{para}</p>
+                      <p key={j} className="text-sm leading-relaxed mb-2" style={{ color: '#212529' }}>{para}</p>
                     )
                   ))}
                 </div>

@@ -155,17 +155,15 @@ export default function TermsPage() {
   return (
     <div>
       {/* Banner */}
-      <div className="bg-[#0b1a37] py-8 text-white text-center">
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
-          <span className="inline-flex items-center bg-[#162544] text-white text-[11px] font-bold tracking-widest uppercase px-3 py-1 rounded-md mb-4">
-            Legal
-          </span>
-          <h1 className="text-5xl font-bold mt-2">Terms and Conditions</h1>
-          {/* Gold underline */}
-          <div className="w-16 h-1 bg-[#fbaf1b] rounded-full mx-auto mt-4 mb-4"></div>
-          <p className="text-gray-400 text-sm max-w-2xl mx-auto">
-            Please read these terms carefully before using our website or services.
-          </p>
+      {/* Banner */}
+      <div className="relative text-white text-center overflow-hidden" style={{ minHeight: '460px' }}>
+        <div className="absolute inset-0 z-0">
+          <img src="/assets/images/termsimage.jpg" alt="Terms and Conditions"
+            className="w-full h-full object-cover object-top" />
+          <div className="absolute inset-0" style={{ background: 'rgba(8,15,36,0.45)' }}></div>
+        </div>
+        <div className="absolute inset-0 z-10 flex flex-col items-center justify-end pb-16 px-6 lg:px-10">
+          <h1 className="text-5xl font-bold text-white">Terms and Conditions</h1>
         </div>
       </div>
 

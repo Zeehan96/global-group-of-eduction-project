@@ -79,8 +79,8 @@ const aboutCards = [
     num: '07', tag: 'Global Impact',
     title: 'WE HELP STUDENTS GROW\nTHEIR GLOBAL POTENTIAL',
     sub: 'Empowering Students Across 30+ Nationalities',
-    desc: 'We provide complete admissions services for Australia, Canada, Europe, UK, USA and other countries, guiding thousands of ambitious students into rewarding international careers.',
-    tags: ['21+ Countries','639+ Universities','63541+ Courses','5570+ Students','100+ Trusted Partners'],
+    desc: 'At Global Group of Education, we turn academic ambitions into global opportunities through expert counselling, personalised university selection and complete admission support, helping students take confident steps towards a brighter international future.',
+    tags: ['Visa Guidance','University Admissions','Expert Counselling','Ongoing Support','Pre-Departure'],
     btn: 'Start Free Assessment', btnHref: 'https://globalgroupofeducationportal.com/login', external: true,
     img: '/assets/images/43346.jpg', imgRight: true,
   },
@@ -126,13 +126,11 @@ export default function HomePage() {
       <section id="about-section" className="bg-white py-8">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
           <div className="text-center mb-6">
-            <span className="inline-flex items-center gap-2 text-[#b87c00] text-[11px] font-semibold tracking-widest uppercase px-3 py-1 rounded-md mb-5" style={{ backgroundColor: 'rgba(255,255,255,1)' }}>
-              <GraduationCap size={13} /> Complete Education Ecosystem
-            </span>
+         
             <h2 className="text-4xl lg:text-5xl font-semibold text-[#0b1a37] leading-tight">
               GLOBAL ADMISSIONS &amp; <span className="text-[#fbaf1b]">CONSULTANCY</span>
             </h2>
-            <p className="text-gray-500 max-w-2xl mx-auto mt-4 text-sm leading-relaxed">
+            <p className="text-[#212529] max-w-2xl mx-auto mt-4 text-sm leading-relaxed">
               Discover our comprehensive admissions services, accredited academic degree pathways, and certified guidance designed to turn your study abroad aspirations into global success.
             </p>
           </div>
@@ -150,8 +148,8 @@ export default function HomePage() {
                     {/* Text left */}
                     <div className="flex-1">
                       <h3 className="text-3xl font-semibold text-[#0b1a37] leading-tight mb-2 whitespace-pre-line">{c.title}</h3>
-                      <p className="text-sm font-semibold text-gray-600 mb-3">{c.sub}</p>
-                      <p className="text-gray-500 text-sm leading-relaxed mb-5">{c.desc}</p>
+                      <p className="text-sm font-semibold text-[#212529] mb-3">{c.sub}</p>
+                      <p className="text-[#212529] text-sm leading-relaxed mb-5">{c.desc}</p>
                       {/* Stats chips */}
                       <div className="flex flex-wrap gap-2 mb-5">
                         {c.tags.map((t) => (
@@ -199,8 +197,8 @@ export default function HomePage() {
                     {/* Text */}
                     <div className="flex-1 min-w-0">
                       <h3 className="text-3xl font-semibold text-[#0b1a37] leading-tight mb-2 whitespace-pre-line">{c.title}</h3>
-                      <p className="text-sm font-semibold text-gray-600 mb-3">{c.sub}</p>
-                      <p className="text-gray-500 text-sm leading-relaxed mb-5">{c.desc}</p>
+                      <p className="text-sm font-semibold text-[#212529] mb-3">{c.sub}</p>
+                      <p className="text-[#212529] text-sm leading-relaxed mb-5">{c.desc}</p>
                       <div className="flex flex-wrap gap-2 mb-5">
                         {c.tags.map(t => (
                           <span key={t} className="border border-gray-300 text-gray-700 text-xs font-semibold px-3 py-1 rounded-md hover:bg-[#fbaf1b] hover:text-white hover:border-[#fbaf1b] transition-colors cursor-default">{t}</span>
