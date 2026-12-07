@@ -337,7 +337,7 @@ const destinationData = {
 export async function generateStaticParams() {
   const pages = getTopLevelPages();
   return pages
-    .filter((p) => p.slug !== 'about-us' && p.slug !== 'contact-us')
+    .filter((p) => p.slug !== 'about-us' && p.slug !== 'contact-us' && p.slug !== 'faq')
     .map((p) => ({ slug: p.slug }));
 }
 
