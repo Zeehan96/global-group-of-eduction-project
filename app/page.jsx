@@ -25,7 +25,7 @@ const aboutCards = [
     num: '01', tag: 'About Global Group',
     title: 'GLOBAL GROUP OF\nEDUCATION',
     sub: '10+ Years of Excellence & Trusted Guidance',
-    desc: 'In this era of educational competition, Global Group of Education brings you the finest consultants to help you achieve your desired degree from one of the best institutes in the UK and world top-ranked universities.',
+    desc: 'In this era of educational competition, Global Group of Education brings you the finest consultants to help you achieve your desired degree from one of the best institutes in the UK and world top ranked universities.',
     tags: ['21+ Countries','639+ Universities','63541+ Courses','5570+ Students','100+ Trusted Partners'],
     btn: 'Explore Our Portal', btnHref: 'https://globalgroupofeducationportal.com/login', external: true,
     img: '/assets/images/steps.jpg', imgRight: true,

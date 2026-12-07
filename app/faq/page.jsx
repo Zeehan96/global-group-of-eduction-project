@@ -6,7 +6,7 @@ import { ChevronDown } from 'lucide-react';
 const faqs = [
   {
     q: 'What is Global Group of Education?',
-    a: 'In this era of educational competition, the Global Group of Education brings you the finest consultants to help you achieve your desired degree from one of the best institutes in the UK and the world top-ranked universities. Our consultants are co-operative and excel at their work.',
+    a: 'In this era of educational competition, the Global Group of Education brings you the finest consultants to help you achieve your desired degree from one of the best institutes in the UK and the world top ranked universities. Our consultants are co-operative and excel at their work.',
   },
   {
     q: 'Is GGE\'s consultation service free?',
