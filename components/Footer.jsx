@@ -151,7 +151,7 @@ export default function Footer() {
               </a>
             </li>
             <li>
-              <a href="https://globalgroupofeducationportal.com/courseFinder/index?access=pass" target="_blank" rel="noreferrer" className="flex items-center gap-3 group">
+              <a href="https://globalgroupofeducationportal.com/courseFinder/index?access=pass" className="flex items-center gap-3 group">
                 <div>
                   <p className="text-white text-sm font-semibold group-hover:text-[#fbaf1b] transition-colors">Apply for Scholarship</p>
                   <p className="text-gray-500 text-xs">Find & apply for funding</p>
