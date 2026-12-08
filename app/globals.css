@@ -8,6 +8,57 @@
   60%       { transform: translateY(-4px); }
 }
 
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+
+.whatsapp-float-wrap {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.whatsapp-float-wrap:hover .whatsapp-tooltip {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.whatsapp-tooltip {
+  background-color: #25D366;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  order: -1;
+  animation: blinkTooltip 2.5s ease-in-out infinite;
+}
+
+@keyframes blinkTooltip {
+  0%, 40%, 100% { opacity: 1; }
+  60%, 80%      { opacity: 0; }
+}
+
+.whatsapp-float {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #25D366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(37,211,102,0.5);
+  transition: transform 0.2s ease;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
 @layer base {
   html, body, * {
     font-family: 'Rubik', sans-serif !important;
