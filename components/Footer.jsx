@@ -86,7 +86,7 @@ export default function Footer() {
           {/* Contact */}
           <div className="flex flex-col gap-2">
             <a href="tel:+447586589659" className="flex items-center gap-2 text-gray-300 text-sm font-semibold hover:text-[#fbaf1b] transition-colors">
-              <span className="text-[#fbaf1b]"><PhoneIcon /></span> +44 7586589659
+              <span className="text-[#fbaf1b]"><PhoneIcon /></span> +44 7586 589659
             </a>
             <a href="mailto:london@globalgroupofeducation.com" className="flex items-center gap-2 text-gray-300 text-xs font-semibold hover:text-[#fbaf1b] transition-colors">
               <span className="text-[#fbaf1b]"><MailIcon /></span> london@globalgroupofeducation.com

@@ -1,7 +1,24 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Phone, Mail, Send, CheckCircle, PhoneCall } from 'lucide-react';
+
+function useWhatsAppNumber() {
+  const [waNumber, setWaNumber] = useState('447586589659');
+  useEffect(() => {
+    fetch('https://ip-api.com/json/?fields=countryCode')
+      .then(r => r.json())
+      .then(data => {
+        if (data.countryCode === 'PK') {
+          setWaNumber('923010053333');
+        } else {
+          setWaNumber('447586589659');
+        }
+      })
+      .catch(() => {});
+  }, []);
+  return waNumber;
+}
 
 function ContactForm() {
   const [formData, setFormData] = useState({ name: '', email: '', phone: '', subject: '', message: '' });
@@ -74,6 +91,7 @@ function ContactForm() {
 }
 
 export default function ContactUsPage() {
+  const waNumber = useWhatsAppNumber();
   return (
     <div>
       {/* Banner */}
@@ -116,7 +134,7 @@ export default function ContactUsPage() {
                     </div>
                     <span className="text-white font-bold whitespace-nowrap"
                       style={{ fontSize: '16px', lineHeight: '1' }}>
-                      +44 7586589659
+                      +44 7586 589659
                     </span>
                   </a>
                 </div>
@@ -142,6 +160,8 @@ export default function ContactUsPage() {
                 <div className="flex items-center gap-2 text-sm text-gray-600">
                   <Phone size={13} className="text-[#fbaf1b]" />
                   <a href="tel:+447586589659" className="hover:text-[#fbaf1b] transition-colors">+44 7586 589659</a>
+                  <span className="text-gray-400">|</span>
+                  <a href="tel:+447929348692" className="hover:text-[#fbaf1b] transition-colors">+44 7929 348692</a>
                 </div>
               </div>
               <div className="h-72">
@@ -166,7 +186,9 @@ export default function ContactUsPage() {
                 </div>
                 <div className="flex items-center gap-2 text-sm text-gray-600">
                   <Phone size={13} className="text-[#fbaf1b]" />
-                  <a href="tel:+923233303333" className="hover:text-[#fbaf1b] transition-colors">+92 323 3303333</a>
+                  <a href="tel:+923010053333" className="hover:text-[#fbaf1b] transition-colors">+92 301 0053333</a>
+                  <span className="text-gray-400">|</span>
+                  <a href="tel:+92404515433" className="hover:text-[#fbaf1b] transition-colors">+92 404 515433</a>
                 </div>
               </div>
               <div className="h-72">
@@ -184,7 +206,7 @@ export default function ContactUsPage() {
       {/* Floating WhatsApp Button */}
       <div className="whatsapp-float-wrap">
         <a
-          href="https://api.whatsapp.com/send/?phone=447586588658&text=Hello%2C%20I%20would%20like%20a%20free%20consultation&type=phone_number&app_absent=0"
+          href={`https://api.whatsapp.com/send/?phone=${waNumber}&text=Hello%2C%20I%20would%20like%20a%20free%20consultation&type=phone_number&app_absent=0`}
           target="_blank"
           rel="noopener noreferrer"
           className="whatsapp-float"
