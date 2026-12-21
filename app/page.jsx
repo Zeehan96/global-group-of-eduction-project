@@ -97,7 +97,7 @@ export default function HomePage() {
           <div className="absolute inset-0"
             style={{ background: 'linear-gradient(to right, rgba(8,15,36,0.70) 0%, rgba(8,15,36,0.40) 40%, rgba(8,15,36,0.0) 65%, rgba(8,15,36,0.0) 100%)' }} />
         </div>
-        <div className="relative z-10 max-w-[1200px] mx-auto px-6 lg:px-10 py-20 flex items-center" style={{ minHeight: '550px' }}>
+        <div className="relative z-10 max-w-[1200px] mx-auto px-0 lg:px-2 py-20 flex items-center" style={{ minHeight: '550px' }}>
           <div className="max-w-lg">
             <p className="hero-text-1 text-sm font-semibold text-white mb-3">
               Welcome and <span className="text-white font-semibold" style={{ textDecoration: 'underline', textDecorationColor: '#fbaf1b', textUnderlineOffset: '4px', textDecorationThickness: '2px' }}>Join Us for Success</span>
