@@ -45,7 +45,7 @@ const aboutCards = [
     sub: 'Merit & Need-Based Funding up to £10,000',
     desc: 'We partner directly with leading universities in Australia, Canada, the UK, and USA to secure lucrative scholarships for our students, easing the financial path to studying abroad.',
     tags: ['British Council Scholarships','Canada Dean Grants','Erasmus Mundus Awards','Partial & Full Awards','UK Vice-Chancellor Awards','USA Merit Scholarships'],
-    btn: 'Find Scholarships', btnHref: 'https://globalgroupofeducationportal.com/login', external: true,
+    btn: 'Find Scholarships', btnHref: 'https://globalgroupofeducationportal.com/student-registration', external: true,
     img: '/assets/images/scolar.jpg', imgRight: true,
   },
   {
