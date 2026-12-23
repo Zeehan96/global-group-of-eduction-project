@@ -2,8 +2,8 @@ import React from 'react';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Cookie Policy | Global Group of Education',
-  description: 'Cookie Policy for Global Group of Education website.',
+  title: 'Cookies Policy | Global Group of Education',
+  description: 'Cookies Policy for Global Group of Education website.',
 };
 
 const sections = [
@@ -104,7 +104,7 @@ export default function CookiePolicyPage() {
           <div className="absolute inset-0" style={{ background: 'rgba(8,15,36,0.45)' }}></div>
         </div>
         <div className="absolute inset-0 z-10 flex flex-col items-center justify-end pb-16 px-6 lg:px-10">
-          <h1 className="text-5xl font-bold text-white">Cookie Policy</h1>
+          <h1 className="text-5xl font-bold text-white">Cookies Policy</h1>
         </div>
       </div>
 

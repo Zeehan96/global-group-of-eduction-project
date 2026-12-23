@@ -204,7 +204,7 @@ export default function Footer() {
               <span>|</span>
               <Link href="/privacy" className="hover:text-[#fbaf1b] transition-colors">Privacy Policy</Link>
               <span>|</span>
-              <Link href="/cookies" className="hover:text-[#fbaf1b] transition-colors">Cookie Policy</Link>
+              <Link href="/cookies" className="hover:text-[#fbaf1b] transition-colors">Cookies Policy</Link>
             </div>
           </div>
 
